@@ -42,11 +42,9 @@ ul {
 
 .nav-item .nav-link{
     color: #ffffff;
-    transition: color 0.3s ease; 
 }
 .container-fluid .navbar-brand{
     color: #ffffff;
-    transition: color 0.3s ease; 
 }
 .nav-item .nav-link:visited, .container-fluid .navbar-brand:visited{
     color: #000000;
@@ -62,9 +60,7 @@ p {
     font-size: 20px;
 }
 
-
-.card1 {
-    grid-area: card1;
+.card1, .card2, .card3, .card4, .card5{
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
@@ -74,30 +70,16 @@ p {
     align-items: center;
     padding: 10px;
     margin-top: 10px;
+}
+.card1 {
+    grid-area: card1;
 }
 .card2{
     grid-area: card2;
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    border: 2px solid #0d0f41;
-    background-color: #ffffff;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    margin-top: 10px;
 }
 .card3 {
     grid-area: card3;
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    border: 2px solid #0d0f41;
-    background-color: #ffffff;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    margin-top: 10px;
+
 }
 .informacion-extra{
     display: grid;
@@ -111,27 +93,9 @@ p {
 
 .card4 {
     grid-area: card4;
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    border: 2px solid #0d0f41;
-    background-color: #ffffff;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    margin-top: 10px;
 }
 .card5 {
     grid-area: card5;
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    border: 2px solid #0d0f41;
-    background-color: #ffffff;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    margin-top: 10px;
 }
 h2{
     text-align: center;
