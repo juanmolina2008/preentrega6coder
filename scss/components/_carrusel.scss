@@ -1,0 +1,22 @@
+@use "../utilities/variables" as *;
+
+.carrusel {
+    padding: 75px;
+}
+
+.mi-carrusel {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.img-carrusel {
+    border: 5px solid $color-borde-carrusel;
+    height: 500px;
+    object-fit: cover;
+}
+
+.texto-carrusel {
+    background-color: $color-fondo-carrusel;
+    border-radius: 10px;
+    padding: 12px;
+}
