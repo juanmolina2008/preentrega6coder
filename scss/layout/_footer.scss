@@ -1,0 +1,11 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+footer {
+    @include flex-columna;
+    background-color: $color-fondo-nav-footer;
+    color: $color-texto-oscuro;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
