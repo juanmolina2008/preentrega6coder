@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["../scss/base/_tipografia.scss","../scss/utilities/_variables.scss","../scss/base/_base.scss"],"names":[],"mappings":"AACQ;AAER;EACI,aCJe;EDKf;EACA;;;AAGJ;EACI,aCVe;EDWf,OCNoB;EDOpB;;;AAGJ;EACI;;;AAGJ;EACI;;;AElBJ;EACI;EACA;EACA;;;AAGJ;EACI,kBDRiB;;;ACWrB;EACI;;;AAGJ;EACI;EACA,ODZgB;;;ACepB;EACI","file":"styles.css"}

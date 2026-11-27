@@ -1,0 +1,22 @@
+@use "../utilities/variables" as *;
+@import url('https://googleapis.com');
+
+.sancreek-regular {
+    font-family: $fuente-principal;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    font-family: $fuente-principal;
+    color: $color-texto-principal;
+    line-height: 1.6;
+}
+
+h2 {
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+}
