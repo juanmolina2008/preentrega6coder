@@ -7,6 +7,10 @@
     align-items: center;
 }
 
+@mixin transicion-suave($propiedad: all, $duracion: 0.3s) {
+    transition: $propiedad $duracion ease-in-out;
+}
+
 @mixin tablet {
     @media (min-width: #{$breakpoint-tablet}) {
         @content;
