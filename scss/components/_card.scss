@@ -1,39 +1,66 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
-.card1, .card2, .card3, .card4, .card5 {
+%tarjeta-base {
     @include flex-columna;
     flex-wrap: wrap;
     border: 2px solid $color-borde-tarjeta;
     background-color: $color-fondo-tarjeta;
-    padding: 10px;
-    margin-top: 10px;
-}
+    padding: $espacio-base;
+    margin-top: $espacio-base;
+    @include transicion-suave(transform, 0.3s);
 
-.card1 { grid-area: card1; }
-
-.card2 {
-    grid-area: card2;
-
-    ul li {
-        font-size: 20px;
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 16px $color-sombra-hover;
     }
 }
 
-.card3 { grid-area: card3; }
-.card4 { grid-area: card4; }
-.card5 { grid-area: card5; }
+.card1 {
+    @extend %tarjeta-base;
+    grid-area: card1;
+}
+
+.card2 {
+    @extend %tarjeta-base;
+    grid-area: card2;
+
+    ul li {
+        font-size: $espacio-base * 2;
+    }
+}
+
+.card3 {
+    @extend %tarjeta-base;
+    grid-area: card3;
+}
+
+.card4 {
+    @extend %tarjeta-base;
+    grid-area: card4;
+}
+
+.card5 {
+    @extend %tarjeta-base;
+    grid-area: card5;
+}
 
 .img-card {
-    width: 450px;
+    width: 100%;
+    max-width: 450px;
     height: 250px;
-    padding: 0 50px;
+    object-fit: cover;
+    padding: 0 $espacio-base;
+
+    @include tablet {
+        padding: 0 ($espacio-base * 5);
+    }
 }
 
 .tarjetas {
     display: grid;
-    margin-top: 40px;
-    gap: 3rem;
+    margin-top: $espacio-base * 4;
+    gap: 2rem;
     grid-template-columns: 1fr;
     grid-template-areas:
         "card1"
@@ -41,6 +68,7 @@
         "card3";
 
     @include tablet {
+        gap: 3rem;
         grid-template-columns: 1fr 1fr;
         grid-template-areas:
             "card1 card2"
@@ -56,14 +84,15 @@
 
 .informacion-extra {
     display: grid;
-    margin-top: 40px;
-    gap: 3rem;
+    margin-top: $espacio-base * 4;
+    gap: 2rem;
     grid-template-columns: 1fr;
     grid-template-areas:
         "card4"
         "card5";
 
     @include tablet {
+        gap: 3rem;
         grid-template-columns: 1fr 1fr;
         grid-template-areas:
             "card4 card5";
